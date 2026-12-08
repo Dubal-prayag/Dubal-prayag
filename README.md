@@ -5,7 +5,6 @@
 **Machine Learning & AI Developer**  
 Deep Learning · Computer Vision · NLP · LLMs · Applied AI  
 
-🌐 Portfolio: [**https://dubal-prayag.github.io**](https://dubal-prayag.github.io)
 
 </div>
 
@@ -94,8 +93,8 @@ Deep Learning · Computer Vision · NLP · LLMs · Applied AI
 
 <div align="center">
 
-[🌐 Portfolio](https://dubal-prayag.github.io) ·
-[💻 GitHub](https://github.com/Dubal-prayag) ·
+[🌐 CodeForces](https://codeforces.com/profile/prayag_26) ·
+[💻 LeetCode](https://leetcode.com/u/prayag-dubal) ·
 [🔗 LinkedIn](https://www.linkedin.com/in/prayag-dubal-5671a8286/) ·
 [✉ Email](mailto:dubalprayag26@gmail.com)
 
